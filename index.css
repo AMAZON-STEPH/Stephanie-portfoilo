@@ -1,0 +1,50 @@
+body{
+    background: #0d1117;
+    color: white;
+}
+#imagefloat{
+    position: relative;
+    width: 380px;
+    height: 380px;
+}
+
+.orbit{
+    position: absolute;
+    inset: 0;
+    animation: orbit 10s linear infinite;
+}
+
+.badge{
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    background: #252526;
+    color: #bfdbfe;
+    padding: 8px 16px;
+    border-radius: 12px;
+    border: 1px solid #555;
+    white-space: nowrap;
+    box-shadow: 0 10px 20px rgba(0,0,0,.3);
+}
+
+.orbit2{
+    animation-delay: -2.5s;
+}
+
+.orbit3{
+    animation-delay: -5s;
+}
+
+.orbit4{
+    animation-delay: -7.5s;
+}
+
+@keyframes orbit{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
