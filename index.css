@@ -1,11 +1,19 @@
 body{
     background: #0d1117;
     color: white;
+    /* overflow: hidden; */
 }
+html,
+body{
+    overflow-x:hidden;
+    width:100%;
+}
+
 #imagefloat{
     position: relative;
-    width: 380px;
-    height: 380px;
+    width: 100%;
+    max-width:380px;
+    aspect-ratio:1/1;
 }
 
 .orbit{
@@ -17,17 +25,22 @@ body{
 .badge{
     position: absolute;
     left: 50%;
-    top: 0;
+    top: -30px;
+    padding: 8px 16px;
+    border-radius: 12px;
     transform: translateX(-50%);
     background: #252526;
     color: #bfdbfe;
     padding: 8px 16px;
     border-radius: 12px;
     border: 1px solid #555;
-    white-space: nowrap;
+    white-space:normal;
+     max-width:140px;
+    text-align:center;
+    font-size:12px;
+    word-break: break-word;
     box-shadow: 0 10px 20px rgba(0,0,0,.3);
 }
-
 .orbit2{
     animation-delay: -2.5s;
 }
